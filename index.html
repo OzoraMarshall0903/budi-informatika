@@ -1,0 +1,48 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Budi Informatika - Belajar Kalkulus</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Budi Infor</h1>
+        <p>Platform Belajar Kalkulus Interaktif</p>
+    </header>
+
+    <main>
+        <section id="quiz-section">
+            <h2>Latihan Soal</h2>
+            <div id="topic-buttons">
+                <button onclick="loadQuestion('limit')">Limit</button>
+                <button onclick="loadQuestion('integral')">Integral</button>
+                <button onclick="loadQuestion('differential')">Diferensial</button>
+            </div>
+            <div id="question-container"></div>
+        </section>
+
+        <section id="chat-section">
+            <h2>Chatbox AI</h2>
+            <div id="chat-history"></div>
+            <div id="chat-input">
+                <input type="text" id="user-message" placeholder="Ketik pertanyaan Anda...">
+                <button onclick="sendMessage()">Kirim</button>
+            </div>
+        </section>
+
+        <section id="video-section">
+            <h2>Video Materi:</h2>
+            <div class="video-container">
+                <iframe src="https://www.youtube.com/embed/W6V14ii7bek?si=CHKvS5ahRtsXoxNg" frameborder="0" allowfullscreen></iframe>
+                <iframe src="https://www.youtube.com/embed/X8KHNOzxJLU?si=u3BYV5aQ889lmWj0" frameborder="0" allowfullscreen></iframe>
+                <iframe src="https://www.youtube.com/embed/eaR867CPf4I?si=pBj0ZvgRrT6UNlgif" frameborder="0" allowfullscreen></iframe>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
